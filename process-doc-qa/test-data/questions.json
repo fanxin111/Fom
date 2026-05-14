@@ -1,0 +1,41 @@
+{
+  "description": "在 Chat 界面或 POST /api/chat 中可粘贴的测试问题，与 test-data 中文档语义对应",
+  "apiExample": {
+    "method": "POST",
+    "url": "/api/chat",
+    "headers": { "Content-Type": "application/json" },
+    "body": { "question": "浇注温度控制在什么范围？" }
+  },
+  "questions": [
+    {
+      "id": "Q1",
+      "question": "树脂砂造型时砂型紧实率要求是多少？",
+      "relatedChunkHint": "造型与制芯"
+    },
+    {
+      "id": "Q2",
+      "question": "中频炉出铁温度和球化后静置时间有什么规定？",
+      "relatedChunkHint": "熔炼与球化处理"
+    },
+    {
+      "id": "Q3",
+      "question": "阀体铸件的浇注温度区间是多少？薄壁件应取上限还是下限？",
+      "relatedChunkHint": "浇注与冷却"
+    },
+    {
+      "id": "Q4",
+      "question": "去应力退火温度和保温时间如何规定？",
+      "relatedChunkHint": "热处理与检验"
+    },
+    {
+      "id": "Q5",
+      "question": "镁残留量控制在什么范围？",
+      "relatedChunkHint": "熔炼与球化处理"
+    },
+    {
+      "id": "Q6",
+      "question": "资料里有没有提到低压铸造？",
+      "relatedChunkHint": "应触发模型回答资料不足（若向量库仅有本样例）"
+    }
+  ]
+}

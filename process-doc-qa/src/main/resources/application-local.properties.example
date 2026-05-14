@@ -1,0 +1,4 @@
+# 使用方式 B 时：复制本文件为同目录下的 application-local.properties，将等号后改为你的百炼 API Key。
+# application-local.properties 已在项目 .gitignore 中，勿提交到 Git。
+# 启动时启用 Spring profile：local（IDEA Run Configuration → Active profiles 填 local）
+alibaba.dashscope.api-key=在此填写你的密钥
